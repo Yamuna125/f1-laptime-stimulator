@@ -1,0 +1,15 @@
+type,length_m,radius_m
+straight,1373,0
+corner,120,40
+straight,250,0
+corner,650,350
+straight,150,0
+corner,100,45
+straight,300,0
+corner,120,90
+straight,200,0
+corner,100,60
+straight,700,0
+corner,280,70
+straight,900,0
+corner,550,150
